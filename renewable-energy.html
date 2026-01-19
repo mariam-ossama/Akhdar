@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akhdar - Renewable Energy News</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+	<link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+	<link rel="stylesheet" href="assets/css/slicknav.css">
+	<link rel="stylesheet" href="assets/css/animate.min.css">
+	<link rel="stylesheet" href="assets/css/hamburgers.min.css">
+	<link rel="stylesheet" href="assets/css/magnific-popup.css">
+	<link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+	<link rel="stylesheet" href="assets/css/themify-icons.css">
+	<link rel="stylesheet" href="assets/css/slick.css">
+	<link rel="stylesheet" href="assets/css/nice-select.css">
+	<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- Navbar Start -->
+<header>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container-fluid px-4">
+      
+      <!-- Logo -->
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/img/logo/logo.png" alt="Logo" height="40">
+      </a>
+
+      <!-- Mobile toggle -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar content -->
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-4">
+
+          <!-- Home -->
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+
+          <!-- Environmental News Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link d-flex align-items-center" href="#" role="button" data-bs-toggle="dropdown">
+              Environmental News <span class="ms-1">&#x25BC;</span>
+            </a>
+            <ul class="dropdown-menu custom-dropdown">
+              <li><a class="dropdown-item" href="news-local.html">Local News</a></li>
+              <li><a class="dropdown-item" href="news-international.html">International News</a></li>
+            </ul>
+          </li>
+
+          <!-- Other top-level links -->
+          <li class="nav-item"><a class="nav-link" href="renewable-energy.html">Renewable Energy</a></li>
+          <li class="nav-item"><a class="nav-link" href="recycling.html">Recycling & Waste</a></li>
+          <li class="nav-item"><a class="nav-link" href="climate-change.html">Climate Change</a></li>
+          <li class="nav-item"><a class="nav-link" href="green-economy.html">Green Economy</a></li>
+          <li class="nav-item"><a class="nav-link" href="video-reports.html">Video Reports</a></li>
+
+          <!-- Journalist dropdown (only visible if logged in as journalist) -->
+          <li class="nav-item dropdown journalist-only d-none">
+            <a class="nav-link d-flex align-items-center" href="#" role="button" data-bs-toggle="dropdown">
+              Journalist <span class="ms-1">&#x25BC;</span>
+            </a>
+            <ul class="dropdown-menu custom-dropdown">
+              <li><a class="dropdown-item" href="journalist-dashboard.html">Dashboard</a></li>
+              <li><a class="dropdown-item" href="create-news.html">Create News</a></li>
+            </ul>
+          </li>
+
+          <!-- Authentication Links -->
+          <li class="nav-item guest-only"><a class="nav-link" href="login.html">Login</a></li>
+          <li class="nav-item guest-only"><a class="nav-link" href="register.html">Register</a></li>
+          <li class="nav-item auth-only d-none"><a class="nav-link" href="profile.html">Profile</a></li>
+          <li class="nav-item auth-only d-none"><a class="nav-link" href="#" onclick="logout()">Logout</a></li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<main class="py-5">
+  <div class="container">
+    <!-- Page Title -->
+    <div class="row justify-content-center mb-5">
+      <div class="col-md-8 text-center">
+        <h2>Renewable Energy News</h2>
+        <p>Stay updated on the latest solar, wind, and clean energy news, projects, and innovations.</p>
+      </div>
+    </div>
+
+    <!-- Vertical News Feed -->
+    <div class="row">
+      <div class="col-12">
+        <!-- News Card 1 -->
+        <div class="card news-card">
+          <img src="assets/img/gallery/home-blog1.png" alt="Solar Project">
+          <div class="news-card-body">
+            <h5>Innovative Solar Project Powers Local Village</h5>
+            <p>Solar panels bring clean energy to remote communities, reducing reliance on fossil fuels and creating sustainable solutions. Local residents now have access to electricity for schools, homes, and businesses, significantly improving their quality of life. The project demonstrates how renewable energy can empower communities while protecting the environment.</p>
+          </div>
+        </div>
+
+        <!-- News Card 2 -->
+        <div class="card news-card">
+          <img src="assets/img/gallery/home-blog2.png" alt="Wind Farm">
+          <div class="news-card-body">
+            <h5>Wind Farm Expansion Creates Sustainable Energy</h5>
+            <p>A new wind farm expansion is providing clean electricity to thousands of households. The project reduces carbon emissions by replacing fossil fuels and promotes sustainable energy practices. Community workshops have also been held to educate residents on renewable energy benefits, encouraging wider adoption across the region.</p>
+          </div>
+        </div>
+
+        <!-- News Card 3 -->
+        <div class="card news-card">
+          <img src="assets/img/gallery/home-blog1.png" alt="Green Innovations">
+          <div class="news-card-body">
+            <h5>Green Technology Lab Develops Clean Energy Solutions</h5>
+            <p>Researchers at the Green Technology Lab are developing innovative solutions for clean energy production and efficiency. From solar tiles integrated into building facades to small-scale wind turbines for communities, the lab’s work helps reduce reliance on non-renewable resources. This initiative also provides opportunities for local engineers and students to participate in environmental innovation projects.</p>
+          </div>
+        </div>
+
+        <div class="card news-card">
+          <!-- <img src="assets/img/gallery/home-blog1.png" alt="Green Innovations"> -->
+          <div class="news-card-body">
+            <h5>Green Technology Lab Develops Clean Energy Solutions</h5>
+            <p>Researchers at the Green Technology Lab are developing innovative solutions for clean energy production and efficiency. From solar tiles integrated into building facades to small-scale wind turbines for communities, the lab’s work helps reduce reliance on non-renewable resources. This initiative also provides opportunities for local engineers and students to participate in environmental innovation projects.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./assets/js/navbar.js"></script>
+</body>
+</html>

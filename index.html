@@ -1,0 +1,415 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Akhdar - Environmental News & Solutions</title>
+    <meta name="description" content="Akhdar: The Environment Has a Voice - Latest environmental news, renewable energy, climate change, and sustainability initiatives.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.ico">
+
+    <!-- CSS here -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/css/slicknav.css">
+    <link rel="stylesheet" href="assets/css/flaticon.css">
+    <link rel="stylesheet" href="assets/css/progressbar_barfiller.css">
+    <link rel="stylesheet" href="assets/css/gijgo.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/animated-headline.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="assets/css/themify-icons.css">
+    <link rel="stylesheet" href="assets/css/slick.css">
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- Preloader Start -->
+    <div id="preloader-active">
+        <div class="preloader d-flex align-items-center justify-content-center">
+            <div class="preloader-inner position-relative">
+                <div class="preloader-circle"></div>
+                <div class="preloader-img pere-text">
+                    <img src="assets/img/logo/loder.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container-fluid px-4">
+      
+      <!-- Logo -->
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/img/logo/logo.png" alt="Logo" height="40">
+      </a>
+
+      <!-- Mobile toggle -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar content -->
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-4">
+
+          <!-- Home -->
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+
+          <!-- Environmental News Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link d-flex align-items-center" href="#" role="button" data-bs-toggle="dropdown">
+              Environmental News <span class="ms-1">&#x25BC;</span>
+            </a>
+            <ul class="dropdown-menu custom-dropdown">
+              <li><a class="dropdown-item" href="news-local.html">Local News</a></li>
+              <li><a class="dropdown-item" href="news-international.html">International News</a></li>
+            </ul>
+          </li>
+
+          <!-- Other top-level links -->
+          <li class="nav-item"><a class="nav-link" href="renewable-energy.html">Renewable Energy</a></li>
+          <li class="nav-item"><a class="nav-link" href="recycling.html">Recycling & Waste</a></li>
+          <li class="nav-item"><a class="nav-link" href="climate-change.html">Climate Change</a></li>
+          <li class="nav-item"><a class="nav-link" href="green-economy.html">Green Economy</a></li>
+          <li class="nav-item"><a class="nav-link" href="video-reports.html">Video Reports</a></li>
+
+          <!-- Journalist dropdown (only visible if logged in as journalist) -->
+          <li class="nav-item dropdown journalist-only d-none">
+            <a class="nav-link d-flex align-items-center" href="#" role="button" data-bs-toggle="dropdown">
+              Journalist <span class="ms-1">&#x25BC;</span>
+            </a>
+            <ul class="dropdown-menu custom-dropdown">
+              <li><a class="dropdown-item" href="journalist-dashboard.html">Dashboard</a></li>
+              <li><a class="dropdown-item" href="create-news.html">Create News</a></li>
+            </ul>
+          </li>
+
+          <!-- Authentication Links -->
+          <li class="nav-item guest-only"><a class="nav-link" href="login.html">Login</a></li>
+          <li class="nav-item guest-only"><a class="nav-link" href="register.html">Register</a></li>
+          <!-- User Icon Dropdown -->
+<li class="nav-item dropdown auth-only d-none">
+ <a class="nav-link dropdown-toggle d-flex align-items-center" href="#" role="button" data-bs-toggle="dropdown">
+    <i class="fas fa-user-circle fa-2x"></i>
+  </a>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><a class="dropdown-item" href="profile.html">Profile</a></li>
+    <li><a class="dropdown-item" href="#" onclick="logout()">Logout</a></li>
+  </ul>
+</li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+    <main>
+        <!-- Hero Slider Start -->
+        <div class="slider-area position-relative">
+            <div class="slider-active dot-style">
+                <!-- Slide 1 -->
+                <div class="single-slider hero-overly slider-height slider-bg1 d-flex align-items-center">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-xl-8 col-lg-8 col-md-8 col-sm-10">
+                                <div class="hero__caption">
+                                    <h1 style="color: #70D76A;">Akhdar</h1>
+                                    <p>“The Environment Has a Voice”<br>Protect nature for a healthier life</p>
+                                    <div class="hero__btn">
+                                        <a href="#" class="hero-btn mb-10">Join Us Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Repeat slides if needed -->
+            </div>
+        </div>
+
+        <!-- Our Mission -->
+        <div class="visit-tailor-area fix">
+            <div class="tailor-offers"></div>
+            <div class="tailor-details">
+                <span>Our Mission</span>
+                <h2>Empowering Environmental Action</h2>
+                <p>
+                    Akhdar informs, educates, and empowers people about environmental issues across Egypt and beyond. 
+                    From wildlife conservation to clean energy projects, we highlight actionable solutions for a greener future.
+                </p>
+                <p class="pera-bottom">
+                    Small actions collectively make a big impact. Join us in protecting nature, reducing pollution, and building sustainable communities.
+                </p>
+                <div class="footer-tittles">
+                    <p>CEO, Akhdar</p>
+                    <h2>Capcilena Hanry</h2>
+                </div>
+            </div>
+        </div>
+
+        <!-- Services -->
+        <div class="service-area section-padding30">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 col-sm-11">
+                        <div class="single-cat text-center mb-30">
+                            <div class="cat-icon">
+                                <img src="assets/img/gallery/services1.png" alt="">
+                            </div>
+                            <div class="cat-cap">
+                                <h5><a href="news-local.html">Environmental News</a></h5>
+                                <p>Stay updated on local and global environmental reports.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-11">
+                        <div class="single-cat text-center mb-30">
+                            <div class="cat-icon">
+                                <img src="assets/img/gallery/services2.png" alt="">
+                            </div>
+                            <div class="cat-cap">
+                                <h5><a href="renewable-energy.html">Renewable Energy</a></h5>
+                                <p>Discover solar, wind, and clean energy innovations across the globe.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-11">
+                        <div class="single-cat text-center mb-30">
+                            <div class="cat-icon">
+                                <img src="assets/img/gallery/services3.png" alt="">
+                            </div>
+                            <div class="cat-cap">
+                                <h5><a href="recycling.html">Recycling & Waste</a></h5>
+                                <p>Learn practical ways to reduce waste and promote a circular economy.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Why Join Us -->
+        <section class="support-company-area fix pt-10">
+            <div class="support-wrapper align-items-center">
+                <div class="left-content">
+                    <div class="section-tittle section-tittle2 mb-30">
+                        <span>Why You Should Join Us</span>
+                        <h2>Because a greener world starts with us</h2>
+                    </div>
+                    <div class="support-caption">
+                        <p class="pera-top">
+                            We provide resources, guidance, and community support to help everyone contribute to environmental protection. Every action counts!
+                        </p>
+                        <a href="#" class="border-btn">Join Us Now</a>
+                    </div>
+                </div>
+                <div class="right-content">
+                    <div class="right-img">
+                        <img src="assets/img/gallery/safe_in.png" alt="">
+                    </div>
+                    <div class="support-img-cap text-center d-flex">
+                        <div class="single-one">
+                            <span>950</span>
+                            <p>Reported Cases Solved</p>
+                        </div>
+                        <div class="single-two">
+                            <span>230</span>
+                            <p>Volunteers Worldwide</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Environmental News / Blog -->
+        <section class="home-blog-area pb-padding">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-xl-8 col-lg-9 col-md-11">
+                        <div class="section-tittle text-center mb-90">
+                            <h2>Latest Environmental News</h2>
+                            <p>Stay informed with the latest news, reports, and initiatives related to sustainability, wildlife, and climate change.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-xl-6 col-lg-6 col-md-6">
+                        <div class="home-blog-single mb-30">
+                            <div class="blog-img-cap">
+                                <div class="blog-img">
+                                    <img src="assets/img/gallery/home-blog1.png" alt="">
+                                </div>
+                                <div class="blog-cap">
+                                    <h3><a href="blog_details.html">Innovative Solar Project Powers Local Village</a></h3>
+                                    <p>Solar panels bring clean energy to remote communities, reducing reliance on fossil fuels and creating sustainable solutions.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-6 col-lg-6 col-md-6">
+                        <div class="home-blog-single mb-30">
+                            <div class="blog-img-cap">
+                                <div class="blog-img">
+                                    <img src="assets/img/gallery/home-blog2.png" alt="">
+                                </div>
+                                <div class="blog-cap">
+                                    <h3><a href="blog_details.html">New Recycling Initiative Reduces Urban Waste</a></h3>
+                                    <p>Communities adopt innovative recycling programs, helping to cut down on landfill waste and promote environmental awareness.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Climate Change & Sustainability -->
+        <section class="green-economy-area section-padding30">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="green-content">
+                            <h2>Climate Change & Sustainability</h2>
+                            <p>Track local and global impacts of climate change and discover actionable solutions for a sustainable future.</p>
+                            <a href="climate-change.html" class="border-btn">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="green-img">
+                            <img src="assets/img/gallery/climate.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-wrapper">
+            <div class="footer-area footer-padding">
+                <div class="container">
+                    <div class="row justify-content-between">
+                        <!-- Logo + description + social -->
+                        <div class="col-xl-4 col-lg-3 col-md-8 col-sm-8">
+                            <div class="single-footer-caption mb-50">
+                                <div class="footer-logo mb-35">
+                                    <a href="index.html">
+                                        <img src="assets/img/logo/logo2_footer.png" alt="Logo">
+                                    </a>
+                                </div>
+                                <div class="footer-tittle">
+                                    <div class="footer-pera">
+                                        <p>Stay updated on the latest environmental news, renewable energy, and climate change initiatives worldwide.</p>
+                                    </div>
+                                </div>
+                                <div class="footer-social">
+                                    <a href="#"><i class="fab fa-twitter"></i></a>
+                                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#"><i class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Our Solutions -->
+                        <div class="col-xl-2 col-lg-3 col-md-4 col-sm-4">
+                            <div class="single-footer-caption mb-50">
+                                <div class="footer-tittle">
+                                    <h4>Our Solutions</h4>
+                                    <ul>
+                                        <li><a href="news-local.html">Local News</a></li>
+                                        <li><a href="news-international.html">International News</a></li>
+                                        <li><a href="renewable-energy.html">Renewable Energy</a></li>
+                                        <li><a href="recycling.html">Recycling & Waste</a></li>
+                                        <li><a href="green-economy.html">Green Economy</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Company -->
+                        <div class="col-xl-2 col-lg-2 col-md-4 col-sm-4">
+                            <div class="single-footer-caption mb-50">
+                                <div class="footer-tittle">
+                                    <h4>Company</h4>
+                                    <ul>
+                                        <li><a href="about.html">About Us</a></li>
+                                        <li><a href="projects.html">Projects</a></li>
+                                        <li><a href="blog.html">Blog</a></li>
+                                        <li><a href="what-do.html">What We Do</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Contact Us -->
+                        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-4">
+                            <div class="single-footer-caption mb-50">
+                                <div class="footer-tittle">
+                                    <h4>Contact Us</h4>
+                                    <ul>
+                                        <li><a href="mailto:info@environmentalnews.com">info@environmentalnews.com</a></li>
+                                        <li><a href="#">123 Green Street, Cairo, Egypt</a></li>
+                                        <li><a href="privacy.html">Privacy Policy</a></li>
+                                        <li class="number"><a href="tel:+201234567890">+20 123 456 7890</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Footer bottom -->
+            <div class="footer-bottom-area">
+                <div class="container">
+                    <div class="footer-border">
+                        <div class="row d-flex align-items-center">
+                            <div class="col-xl-12">
+                                <div class="footer-copy-right text-center">
+                                    <p>&copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | Made with <i class="fa fa-heart" aria-hidden="true"></i> by Akhdar</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Up -->
+    <div id="back-top">
+        <a title="Go to Top" href="#"> <i class="fas fa-level-up-alt"></i></a>
+    </div>
+
+    <!-- JS here -->
+    <script src="./assets/js/vendor/modernizr-3.5.0.min.js"></script>
+    <script src="./assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="./assets/js/jquery.slicknav.min.js"></script>
+    <script src="./assets/js/owl.carousel.min.js"></script>
+    <script src="./assets/js/slick.min.js"></script>
+    <script src="./assets/js/wow.min.js"></script>
+    <script src="./assets/js/animated.headline.js"></script>
+    <script src="./assets/js/jquery.magnific-popup.js"></script>
+    <script src="./assets/js/gijgo.min.js"></script>
+    <script src="./assets/js/jquery.nice-select.min.js"></script>
+    <script src="./assets/js/jquery.sticky.js"></script>
+    <script src="./assets/js/jquery.barfiller.js"></script>
+    <script src="./assets/js/jquery.counterup.min.js"></script>
+    <script src="./assets/js/waypoints.min.js"></script>
+    <script src="./assets/js/jquery.countdown.min.js"></script>
+    <script src="./assets/js/hover-direction-snake.min.js"></script>
+    <script src="./assets/js/contact.js"></script>
+    <script src="./assets/js/jquery.form.js"></script>
+    <script src="./assets/js/jquery.validate.min.js"></script>
+    <script src="./assets/js/mail-script.js"></script>
+    <script src="./assets/js/jquery.ajaxchimp.min.js"></script>
+    <script src="./assets/js/main.js"></script>
+    <script src="./assets/js/navbar.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akhdar - Journalist Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+	<link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+	<link rel="stylesheet" href="assets/css/slicknav.css">
+	<link rel="stylesheet" href="assets/css/animate.min.css">
+	<link rel="stylesheet" href="assets/css/hamburgers.min.css">
+	<link rel="stylesheet" href="assets/css/magnific-popup.css">
+	<link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+	<link rel="stylesheet" href="assets/css/themify-icons.css">
+	<link rel="stylesheet" href="assets/css/slick.css">
+	<link rel="stylesheet" href="assets/css/nice-select.css">
+	<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container-fluid px-4">
+      
+      <!-- Logo -->
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/img/logo/logo.png" alt="Logo" height="40">
+      </a>
+
+      <!-- Mobile toggle -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar content -->
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-4">
+
+          <!-- Home -->
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+
+          <!-- Environmental News Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link d-flex align-items-center" href="#" role="button" data-bs-toggle="dropdown">
+              Environmental News <span class="ms-1">&#x25BC;</span>
+            </a>
+            <ul class="dropdown-menu custom-dropdown">
+              <li><a class="dropdown-item" href="news-local.html">Local News</a></li>
+              <li><a class="dropdown-item" href="news-international.html">International News</a></li>
+            </ul>
+          </li>
+
+          <!-- Other top-level links -->
+          <li class="nav-item"><a class="nav-link" href="renewable-energy.html">Renewable Energy</a></li>
+          <li class="nav-item"><a class="nav-link" href="recycling.html">Recycling & Waste</a></li>
+          <li class="nav-item"><a class="nav-link" href="climate-change.html">Climate Change</a></li>
+          <li class="nav-item"><a class="nav-link" href="green-economy.html">Green Economy</a></li>
+          <li class="nav-item"><a class="nav-link" href="video-reports.html">Video Reports</a></li>
+
+          <!-- Journalist dropdown (only visible if logged in as journalist) -->
+          <li class="nav-item dropdown journalist-only d-none">
+            <a class="nav-link d-flex align-items-center" href="#" role="button" data-bs-toggle="dropdown">
+              Journalist <span class="ms-1">&#x25BC;</span>
+            </a>
+            <ul class="dropdown-menu custom-dropdown">
+              <li><a class="dropdown-item" href="journalist-dashboard.html">Dashboard</a></li>
+              <li><a class="dropdown-item" href="create-news.html">Create News</a></li>
+            </ul>
+          </li>
+
+          <!-- Authentication Links -->
+          <li class="nav-item guest-only"><a class="nav-link" href="login.html">Login</a></li>
+          <li class="nav-item guest-only"><a class="nav-link" href="register.html">Register</a></li>
+          <li class="nav-item auth-only d-none"><a class="nav-link" href="profile.html">Profile</a></li>
+          <li class="nav-item auth-only d-none"><a class="nav-link" href="#" onclick="logout()">Logout</a></li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main class="py-5">
+  <div class="container">
+    <h2 class="mb-4">My News Articles</h2>
+
+    <!-- News Article 1 -->
+    <div class="d-flex article-card">
+      <img src="assets/img/gallery/home-blog1.png" alt="Article Image">
+      <div class="article-body flex-grow-1">
+        <h5>Innovative Solar Project Powers Local Village</h5>
+        <p>Published: Jan 12, 2026</p>
+        <p>Solar panels bring clean energy to remote communities, reducing reliance on fossil fuels...</p>
+        <div>
+          <button class="btn btn-sm btn-success me-2">Edit</button>
+          <button class="btn btn-sm btn-danger">Delete</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- News Article 2 -->
+    <div class="d-flex article-card">
+      <img src="assets/img/gallery/home-blog2.png" alt="Article Image">
+      <div class="article-body flex-grow-1">
+        <h5>Wind Farm Expansion Creates Sustainable Energy</h5>
+        <p>Published: Jan 10, 2026</p>
+        <p>A new wind farm expansion is providing clean electricity to thousands of households...</p>
+        <div>
+          <button class="btn btn-sm btn-success me-2">Edit</button>
+          <button class="btn btn-sm btn-danger">Delete</button>
+        </div>
+      </div>
+    </div>
+    <div class="d-flex article-card">
+      <!-- <img src="assets/img/gallery/home-blog2.png" alt="Article Image"> -->
+      <div class="article-body flex-grow-1">
+        <h5>Wind Farm Expansion Creates Sustainable Energy</h5>
+        <p>Published: Jan 10, 2026</p>
+        <p>A new wind farm expansion is providing clean electricity to thousands of households...</p>
+        <div>
+          <button class="btn btn-sm btn-success me-2">Edit</button>
+          <button class="btn btn-sm btn-danger">Delete</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Add more articles as needed -->
+  </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./assets/js/navbar.js"></script>
+</body>
+</html>
